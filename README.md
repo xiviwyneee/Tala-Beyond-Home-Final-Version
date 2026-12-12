@@ -35,6 +35,13 @@ You can also set the `GODOT_DOTNET` environment variable to that executable or a
 
 ## Source layout
 
+| To find | Start here |
+| --- | --- |
+| The scene Godot opens at startup | [Scenes/Prologue.tscn](Scenes/Prologue.tscn), set in [project.godot](project.godot) |
+| The C# coordinator attached to that scene | [Scripts/Application/Prologue.cs](Scripts/Application/Prologue.cs) |
+| The rover mission and its controls | [Scripts/Campaign/Gameplay/ChapterMission.cs](Scripts/Campaign/Gameplay/ChapterMission.cs) |
+| The files that store player profiles | [Scripts/Model/Saves/ProfileStore.cs](Scripts/Model/Saves/ProfileStore.cs) |
+
 | Folder | What lives there |
 | --- | --- |
 | `Scenes/` | Godot scene files wired to the C# scripts |
