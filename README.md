@@ -4,6 +4,19 @@ By Group 7. Berganio, Calzado, Cortez, Pacon, Silveron.
 
 Tala Reyes and Sinag launch from the Philippine coast to deliver a replacement communications module to Hiraya. The playable prologue leads into two chapters with six rover missions. **Restore the Signal** reopens communications and the crater crossing. **Hiraya Together** supplies the stranded crews and lights the route home. The lunar story ends at Level 6, followed by credits and a short teaser.
 
+## Campaign at a glance
+
+| Chapter | Mission | Goal |
+| --- | --- | --- |
+| Restore the Signal | 1. First Connection | Launch a battery into the relay tray at Outpost A. |
+| Restore the Signal | 2. Across the Crater | Cross the damaged route and deliver the module that reopens the crossing. |
+| Restore the Signal | 3. Higher Ground | Reach the terrace and deliver the last relay module. |
+| Hiraya Together | 4. Emergency Supplies | Make two medical handoffs and power the gate between them. |
+| Hiraya Together | 5. Over the Ridge | Drive the fragile crate across washouts and launch a capsule into the clinic target. |
+| Hiraya Together | 6. The Last Delivery | Power both docks to turn on the beacon. |
+
+See the [campaign guide](docs/CAMPAIGN.md) for route details, star requirements, and how to replay the ending.
+
 ## Play on Windows
 
 Open **TALA Beyond Home.exe** in the Desktop package beside the Source folder.
