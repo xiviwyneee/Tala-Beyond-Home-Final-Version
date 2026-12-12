@@ -6,7 +6,7 @@ Tala Reyes and Sinag launch from the Philippine coast to deliver a replacement c
 
 ## Play on Windows
 
-Open **TALA Beyond Home.exe** in the Desktop package beside the Source folder.
+If you have the packaged desktop build, open **TALA Beyond Home.exe** beside the Source folder. If you cloned this repository, follow [Open the Godot project](#open-the-godot-project) to run from source.
 
 Music and Effects have separate volume sliders under **Settings**.
 
@@ -34,11 +34,20 @@ You can also set the `GODOT_DOTNET` environment variable to that executable or a
 | `Scripts/Verification/` and `Tests/` | In-game verification and model checks |
 | `Assets/`, `Dependencies/`, and `Tools/` | Game artwork, offline build packages, and art tools |
 
-In VS Code, use **Run Build Task** to build the solution, or **Run Task → Check game models** to run the C# checks. Open `project.godot` in Godot to edit scenes or run the source version.
+## Build and check
+
+From the repository root, use the same commands as the VS Code build and **Check game models** tasks:
+
+```sh
+dotnet build TalaRoverEdition.sln
+dotnet run --project Tests/Checks.csproj
+```
 
 ## Controls
 
 Controls appear just before the Earth launch, Level 1, and Level 4. Each full-screen guide covers the inputs for that section. Open **Menu → Controls** during play to revisit the relevant guide.
+
+### Prologue flight
 
 | Input | Action |
 | --- | --- |
@@ -52,6 +61,14 @@ Hold thrust until the Earth release prompt at **200 m**. Release to coast and wa
 
 Settings and progress use the existing Godot user directory. Continue loads the latest prologue checkpoint. After completing the prologue, open **Chapter Map** from its completion screen. Existing Chapter 1 records carry forward into the six-mission campaign.
 
+### Rover missions
+
+After the prologue, open **Chapter Map** and start **First Connection**. Hold **D** or the on-screen **Drive** button to load cargo and accelerate. Hold **S** or **Space** to brake. Hold **A** to brake and reverse from a stop. Press **E** in a marked bay to deploy the launcher or hand over a medical crate. In Level 4, the first handoff sets up a shot that powers the gate to Survey Crew. In Level 5, the garage handoff sets up the medical capsule shot. Pull the cargo back and down, then release to launch. **V** toggles the lane overview. You can also use **← / →** to aim, **↑ / ↓** to adjust speed and tap **Space** to launch with stabilizers deployed. Each mission ends with an earned star rating, measured driving data and the successful flight trace.
+
+Each survey chip unlocks a physics hint for the current level. Press **Q** or select **Hints** to read it again at any time during the mission. The three chips also count toward the survey star.
+
+The dotted guide shows the opening of the arc. Follow the recorded trail after each shot to judge your next adjustment. After a miss, the launcher automatically readies the next capsule. Choose **Retry delivery** to restock at the bay after the final capsule is spent.
+
 ## Documentation
 
 - [Chapter 1 controls, physics and verified routes](docs/CHAPTER_ONE.md)
@@ -62,9 +79,3 @@ Settings and progress use the existing Godot user directory. Continue loads the 
 - [Art direction](docs/ART_DIRECTION.md)
 - [Migration inventory](docs/MIGRATION.md)
 - [Asset and license credits](docs/CREDITS.md)
-
-After the prologue, open **Chapter Map** and start **First Connection**. Hold **D** or the on-screen **Drive** button to load cargo and accelerate. Hold **S** or **Space** to brake. Hold **A** to brake and reverse from a stop. Press **E** in a marked bay to deploy the launcher or hand over a medical crate. In Level 4, the first handoff sets up a shot that powers the gate to Survey Crew. In Level 5, the garage handoff sets up the medical capsule shot. Pull the cargo back and down, then release to launch. **V** toggles the lane overview. You can also use **← / →** to aim, **↑ / ↓** to adjust speed and tap **Space** to launch with stabilizers deployed. Each mission ends with an earned star rating, measured driving data and the successful flight trace.
-
-Each survey chip unlocks a physics hint for the current level. Press **Q** or select **Hints** to read it again at any time during the mission. The three chips also count toward the survey star.
-
-The dotted guide shows the opening of the arc. Follow the recorded trail after each shot to judge your next adjustment. After a miss, the launcher automatically readies the next capsule. Choose **Retry delivery** to restock at the bay after the final capsule is spent.
